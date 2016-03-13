@@ -1,4 +1,4 @@
-**Incredibot** is a slack bot for the Incredibles!
+**Incredibot** is a slack bot for the Incredibles Guild!
 
 # Resources
 * [https://nodejs.org/en/](https://nodejs.org/en/)
