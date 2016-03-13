@@ -13,6 +13,7 @@
 * Unit Testing
 * Determine Incredibot command (#, or @Incredibot?)
 * Build functionality for "incredibot set status playing game"
+* Add integration with the forums
 
 # List of Incredibot Commands
 * #Chuck - Reply with a random Chuck Norris joke from [http://api.icndb.com/jokes/random](http://api.icndb.com/jokes/random).
