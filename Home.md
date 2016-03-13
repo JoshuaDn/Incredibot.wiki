@@ -1,4 +1,4 @@
-**Incredibot ** is a slack bot for the Incredibles!
+**Incredibot** is a slack bot for the Incredibles!
 
 # Resources
 [https://nodejs.org/en/](https://nodejs.org/en/)
@@ -15,4 +15,4 @@ Determine Incredibot command (#, or @Incredibot?)
 Build functionality for "incredibot set status playing game"
 
 # List of Incredibot Commands
-#Chuck - Reply with a random Chuck Norris joke from [http://api.icndb.com/jokes/random](http://api.icndb.com/jokes/random).
+1) #Chuck - Reply with a random Chuck Norris joke from [http://api.icndb.com/jokes/random](http://api.icndb.com/jokes/random).
